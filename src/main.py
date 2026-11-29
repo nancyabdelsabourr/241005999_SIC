@@ -1,10 +1,9 @@
 import sys
 from pathlib import Path
 from typing import Optional
-from line_parser import parse_line
-from pass1 import do_pass1
-from pass2 import do_pass2
-
+from src.line_parser import parse_line
+from src.pass1 import do_pass1
+from src.pass2 import do_pass2
 
 def run_assembler(src_file: Path, out_file: Optional[Path] = None) -> int:
     if not src_file.exists():
