@@ -1,7 +1,7 @@
 from dataclasses import dataclass
 from typing import List, Optional
-from optab import OPTAB, REGISTERS
-from pass1 import Pass1Output, parse_byte_val
+from src.optab import OPTAB, REGISTERS
+from src.pass1 import Pass1Output, parse_byte_val
 
 
 @dataclass
