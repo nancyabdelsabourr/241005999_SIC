@@ -1,7 +1,7 @@
 from dataclasses import dataclass
 from typing import Dict, List, Optional
-from line_parser import ParsedLine
-from optab import OPTAB
+from src.line_parser import ParsedLine
+from src.optab import OPTAB
 
 
 @dataclass
