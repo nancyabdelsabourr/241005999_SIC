@@ -5,6 +5,7 @@ from src.line_parser import parse_line
 from src.pass1 import do_pass1
 from src.pass2 import do_pass2
 
+
 def run_assembler(src_file: Path, out_file: Optional[Path] = None) -> int:
     if not src_file.exists():
         print(f"Error: File not found: {src_file}", file=sys.stderr)
@@ -33,7 +34,7 @@ def run_assembler(src_file: Path, out_file: Optional[Path] = None) -> int:
 
 if __name__ == "__main__":
     if len(sys.argv) < 2 or len(sys.argv) > 3:
-        print("Usage: python src/main.py <input.asm> [output.obj]", file=sys.stderr)
+        print("Usage: python -m src.main <input.asm> [output.obj]", file=sys.stderr)
         sys.exit(1)
 
     inp = Path(sys.argv[1])
